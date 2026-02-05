@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro'
+import GlassCard from '../components/GlassCard.jsx'
+---
+
+<Layout title='V-Strike Web | Tailwind + React'>
+  <main class='flex flex-col items-center justify-center py-16 px-8 min-h-screen text-center'>
+    <h1
+      class='text-[3rem] md:text-[5rem] font-black tracking-tighter mb-2 bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent'
+    >
+      V-STRIKE
+    </h1>
+    <p class='text-xl opacity-60 mb-12'>Estructura Premium con Astro + React + Tailwind</p>
+
+    <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-[1100px]'>
+      <GlassCard
+        client:load
+        title='Tailwind Integrated'
+        description='Utiliza utilidades de bajo nivel para construir interfaces personalizadas rápidamente.'
+        icon='🎨'
+      />
+      <GlassCard
+        client:load
+        title='React Components'
+        description='Componentes interactivos encapsulados y estilizados con clases de Tailwind.'
+        icon='⚛️'
+      />
+      <GlassCard
+        client:load
+        title='Islands Architecture'
+        description='Astro hidrata solo lo necesario, manteniendo un JS mínimo en el cliente.'
+        icon='⚡'
+      />
+    </div>
+  </main>
+</Layout>
