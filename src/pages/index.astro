@@ -1,35 +1,60 @@
 ---
 import Layout from '../layouts/Layout.astro'
 import GlassCard from '../components/GlassCard.jsx'
+import versionsData from '../data/versions.json'
+const { downloadLinks } = versionsData
 ---
 
 <Layout title='V-Strike Web | Tailwind + React'>
-  <main class='flex flex-col items-center justify-center py-16 px-8 min-h-screen text-center'>
+  <main class='flex flex-col items-center justify-center py-12 md:py-16 px-6 md:px-8 min-h-screen text-center'>
     <h1
-      class='text-[3rem] md:text-[5rem] font-black tracking-tighter mb-2 bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent'
+      class='text-[2.5rem] sm:text-[3.5rem] md:text-[5rem] font-black tracking-tighter mb-2 bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent leading-none'
     >
       V-STRIKE
     </h1>
-    <p class='text-xl opacity-60 mb-12'>Estructura Premium con Astro + React + Tailwind</p>
+    <p class='text-lg md:text-xl opacity-60 mb-6 max-w-lg'>Visor, Organizador y Gestor de Archivos Láser</p>
+    
+    <!-- CTA Principal -->
+    <div class='flex flex-col sm:flex-row items-center justify-center gap-4 mb-10 md:mb-12'>
+      <a 
+        href='/product'
+        class='group inline-flex items-center justify-center gap-3 px-8 md:px-10 py-4 md:py-5 rounded-2xl bg-gradient-to-r from-violet-500 to-cyan-400 text-white font-bold text-base md:text-lg uppercase tracking-wide transition-all duration-300 hover:shadow-[0_0_40px_rgba(124,77,255,0.6)] hover:scale-105'
+      >
+        Ver Producto
+        <svg class='w-4 h-4 md:w-5 md:h-5 group-hover:translate-x-1 transition-transform' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 5l7 7-7 7'></path>
+        </svg>
+      </a>
 
-    <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-[1100px]'>
+      <a 
+        href={downloadLinks.windows}
+        class='group inline-flex items-center justify-center gap-3 px-8 md:px-10 py-4 md:py-5 rounded-2xl bg-white/5 border border-white/10 text-white font-bold text-base md:text-lg uppercase tracking-wide transition-all duration-300 hover:bg-white/10 hover:scale-105 backdrop-blur-sm'
+      >
+        Descargar
+        <svg class='w-4 h-4 md:w-5 md:h-5' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4'></path>
+        </svg>
+      </a>
+    </div>
+
+    <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 w-full max-w-[1100px]'>
       <GlassCard
         client:load
-        title='Tailwind Integrated'
-        description='Utiliza utilidades de bajo nivel para construir interfaces personalizadas rápidamente.'
-        icon='🎨'
-      />
-      <GlassCard
-        client:load
-        title='React Components'
-        description='Componentes interactivos encapsulados y estilizados con clases de Tailwind.'
-        icon='⚛️'
-      />
-      <GlassCard
-        client:load
-        title='Islands Architecture'
-        description='Astro hidrata solo lo necesario, manteniendo un JS mínimo en el cliente.'
+        title='Conversión LBRN2'
+        description='Transforma archivos de LightBurn a vectores SVG manteniendo capas y diseño original.'
         icon='⚡'
+      />
+      <GlassCard
+        client:load
+        title='Dashboard Inteligente'
+        description='Gestiona múltiples archivos con vistas industrial y comercial organizadas por grosor.'
+        icon='📁'
+      />
+      <GlassCard
+        client:load
+        title='Visor Avanzado'
+        description='Previsualiza diseños con control de capas, zoom y análisis detallado de paths.'
+        icon='👁️'
       />
     </div>
   </main>

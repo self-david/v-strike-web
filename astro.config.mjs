@@ -1,4 +1,5 @@
 // @ts-check
+// Force reload: 1
 import { defineConfig } from 'astro/config';
 
 import react from '@astrojs/react';

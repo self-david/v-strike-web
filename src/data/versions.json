@@ -1,0 +1,27 @@
+{
+  "current": "1.0.0",
+  "downloadLinks": {
+    "windows": "https://github.com/self-david/v-strike-web/releases/download/v1/v-strike.1.0.0.exe",
+    "github": "https://github.com/self-david/v-strike-web/releases"
+  },
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-02-05",
+      "tag": "Estable",
+      "tagColor": "emerald",
+      "changelog": [
+        "Mejor rendimiento general",
+        "Corrección de errores críticos",
+        "Nuevo sistema de exportación"
+      ],
+      "features": [
+        "Conversión LBRN2 a SVG con preservación de capas",
+        "Dashboard de archivos con vista industrial y comercial",
+        "Visor SVG avanzado con previsualización de capas",
+        "Interfaz drag & drop para conversión rápida",
+        "Configuración personalizada de salida"
+      ]
+    }
+  ]
+}
